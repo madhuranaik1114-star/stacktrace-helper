@@ -102,7 +102,7 @@ const explainError = async () => {
   try {
     // 3. Connect to backend
     const response = await fetch(
-      "http://localhost:8082/api/explain",
+      "https://stacktrace-helper-backend-service.onrender.com/api/explain",
       {
         method: "POST",
         headers: {
