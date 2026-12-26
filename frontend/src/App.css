@@ -1,0 +1,308 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #0b1120;
+  color: white;
+}
+
+.app {
+  min-height: 100vh;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 8%;
+  background: #111827;
+  border-bottom: 1px solid #263248;
+}
+
+.navbar h2 {
+  color: #60a5fa;
+}
+
+.navbar span {
+  color: #9ca3af;
+}
+
+.container {
+  max-width: 950px;
+  margin: auto;
+  padding: 60px 20px;
+}
+
+.hero {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.hero h1 {
+  font-size: 40px;
+  color: #60a5fa;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  color: #aab4c5;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+.input-card,
+.result-card,
+.history-card {
+  background: #151f32;
+  padding: 30px;
+  border-radius: 14px;
+  border: 1px solid #293750;
+  margin-bottom: 25px;
+}
+
+.input-card h2,
+.result-card h2 {
+  margin-bottom: 20px;
+}
+
+textarea {
+  width: 100%;
+  height: 220px;
+  padding: 18px;
+  border-radius: 9px;
+  background: #0b1120;
+  color: white;
+  border: 1px solid #37465e;
+  resize: vertical;
+  font-size: 15px;
+  outline: none;
+}
+
+textarea:focus {
+  border-color: #60a5fa;
+}
+
+.buttons,
+.result-buttons {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+button {
+  padding: 13px 22px;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.clear-btn {
+  background: #374151;
+}
+
+.result-text {
+  line-height: 1.8;
+  color: #d1d5db;
+  overflow-wrap: anywhere;
+}
+
+.result-text h3,
+.result-text h4 {
+  color: #60a5fa;
+  margin: 22px 0 12px;
+}
+
+.result-text p {
+  margin: 12px 0;
+}
+
+.result-text ul,
+.result-text ol {
+  margin: 12px 0 12px 25px;
+}
+
+.result-text pre {
+  background: #080e1a;
+  border: 1px solid #37465e;
+  padding: 18px;
+  border-radius: 10px;
+  overflow-x: auto;
+  margin: 15px 0;
+}
+
+.result-text code {
+  background: #263449;
+  padding: 3px 6px;
+  border-radius: 4px;
+  font-family: Consolas, monospace;
+}
+
+.result-text pre code {
+  background: transparent;
+  padding: 0;
+  color: #93c5fd;
+}
+
+.result-buttons button:last-child {
+  background: #059669;
+}
+
+.result-buttons button:last-child:hover {
+  background: #047857;
+}
+
+/* History */
+
+.history-card h2 {
+  color: #60a5fa;
+}
+
+.history-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.history-header h2 {
+  margin-bottom: 0;
+}
+
+.clear-history-btn {
+  background: #dc2626;
+}
+
+.clear-history-btn:hover {
+  background: #b91c1c;
+}
+
+.history-item {
+  background: #0b1120;
+  border: 1px solid #37465e;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.history-item p {
+  margin-bottom: 12px;
+  color: #d1d5db;
+}
+
+.history-error {
+  overflow-wrap: anywhere;
+  line-height: 1.6;
+}
+
+.history-item button {
+  margin-top: 5px;
+}
+
+.history-item .delete-btn {
+  background: #dc2626;
+  margin-left: 10px;
+}
+
+.history-item .delete-btn:hover {
+  background: #b91c1c;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #8995a8;
+  border-top: 1px solid #263248;
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .hero h1 {
+    font-size: 28px;
+  }
+
+  .input-card,
+  .result-card,
+  .history-card {
+    padding: 20px;
+  }
+}
+
+/* Mobile Responsive Design */
+
+@media (max-width: 768px) {
+  .container {
+    width: 92%;
+    padding: 15px;
+  }
+
+  .hero h1 {
+    font-size: 28px;
+  }
+
+  .hero p {
+    font-size: 14px;
+  }
+
+  textarea {
+    width: 100%;
+    font-size: 14px;
+  }
+
+  .buttons {
+  flex-direction: column;
+  gap: 10px;
+}
+
+  button {
+    width: 100%;
+  }
+
+  .result-card,
+  .input-card,
+  .history-card {
+    padding: 15px;
+  }
+
+  .history-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero h1 {
+    font-size: 23px;
+  }
+
+  .container {
+    width: 95%;
+  }
+
+  body {
+    font-size: 14px;
+  }
+}
